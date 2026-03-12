@@ -1,6 +1,6 @@
 # FaceForge CV
 
-> Detect faces and objects in images, then enhance their resolution using deep learning.
+-> Detect faces and objects in images, then enhance their resolution using deep learning.
 
 ---
 
@@ -18,7 +18,7 @@ Detects faces and objects using two approaches:
 - **Haar Cascade (OpenCV)** — Classic face and eye detection on static images using `haarcascade_frontalface_default.xml` and `haarcascade_eye.xml`.
 - **YOLOv8 (Ultralytics)** — General-purpose object detection on images and live webcam feeds, using the lightweight `yolov8n.pt` model.
 
-**Key dependencies:** `opencv-python`, `ultralytics`
+**Key dependencies:** `opencv-python`, `ultralytics.`
 
 ---
 
@@ -30,7 +30,7 @@ Upscales low-resolution (64×64) face images to high-resolution (256×256) using
 - **Training:** Adam optimizer, MAE loss, with epoch-level sample saving for visual progress tracking.
 - **Output:** 4× upscaled face images with reconstructed fine detail.
 
-**Key dependencies:** `tensorflow`, `keras`, `opencv-python`, `numpy`, `matplotlib`
+**Key dependencies:** `tensorflow`, `keras`, `opencv-python`, `numpy`, `matplotlib.`
 
 ---
 
